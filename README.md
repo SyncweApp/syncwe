@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://socialify.git.ci/SyncweApp/syncwe/image?description=1&descriptionEditable=%E4%B8%8E%E6%9C%8B%E5%8F%8B%E5%92%8C%E5%AE%B6%E4%BA%BA%E4%B8%80%E8%B5%B7%E5%AE%9E%E6%97%B6%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91%EF%BC%8C%E5%85%B1%E4%BA%AB%E6%AC%A2%E4%B9%90%E6%97%B6%E5%85%89&font=Jost&logo=https%3A%2F%2Fraw.githubusercontent.com%2FSyncweApp%2Fsyncwe%2Fmain%2Fdocs%2Fpublic%2Fassets%2Flogo.png&name=1&owner=1&pattern=Plus&theme=Light" alt="Syncwe" />
+  <img src="https://socialify.git.ci/SyncweApp/syncwe/image?description=1&descriptionEditable=%E4%B8%8E%E6%9C%8B%E5%8F%8B%E5%92%8C%E5%AE%B6%E4%BA%BA%E4%B8%80%E8%B5%B7%E5%AE%9E%E6%97%B6%E8%A7%82%E7%9C%8B%E8%A7%86%E9%A2%91%EF%BC%8C%E5%85%B1%E4%BA%AB%E6%AC%A2%E4%B9%90%E6%97%B6%E5%85%89&font=Jost&logo=https%3A%2F%2Fraw.githubusercontent.com%2FSyncweApp%2Fsyncwe%2Fmain%2Fdocs%2Fpublic%2Fassets%2Flogo.png%3Fv%3D450&name=1&owner=1&pattern=Plus&theme=Light" alt="SyncWe" />
 </p>
 
 <h1 align="center">SyncWe</h1>
@@ -10,13 +10,13 @@
 
 <p align="center">
   <a href="https://github.com/SyncweApp/syncwe/releases/latest">
-    <img src="https://img.shields.io/github/v/release/SyncweApp/syncwe?style=flat&label=release&color=ff4d8d" alt="release">
+    <img src="https://img.shields.io/github/v/release/SyncweApp/syncwe?style=flat&label=release&color=5367f3" alt="release">
   </a>
   <a href="https://github.com/SyncweApp/syncwe/releases">
-    <img src="https://img.shields.io/github/downloads/SyncweApp/syncwe/total?style=flat&label=downloads&color=ff4d8d" alt="downloads">
+    <img src="https://img.shields.io/github/downloads/SyncweApp/syncwe/total?style=flat&label=downloads&color=5367f3" alt="downloads">
   </a>
   <a href="https://syncwe.top/download/">
-    <img src="https://img.shields.io/badge/Android%20%E2%80%A2%20iOS%20%E2%80%A2%20macOS%20%E2%80%A2%20Windows-ff4d8d" alt="platform">
+    <img src="https://img.shields.io/badge/Android%20%E2%80%A2%20iOS%20%E2%80%A2%20macOS%20%E2%80%A2%20Windows-5367f3" alt="platform">
   </a>
   <a href="https://uptime.syncwe.top/">
     <img src="https://uptime.syncwe.top/api/badge/1/status?label=status&upLabel=UP&upColor=22c55e&downLabel=DOWN&downColor=ef4444" alt="status">
@@ -48,14 +48,18 @@
 
 ## 截图
 
+### 💻 桌面端截图
+
 <table>
   <tr>
-    <td width="50%"><img src="docs/public/assets/screenshots/landscape1.jpg" alt="一起看"></td>
-    <td width="50%"><img src="docs/public/assets/screenshots/landscape2.jpg" alt="片源"></td>
+    <td width="33%"><img src="docs/public/assets/screenshots/landscape1.jpg" alt="一起看"></td>
+    <td width="33%"><img src="docs/public/assets/screenshots/landscape2.jpg" alt="片源"></td>
+    <td width="33%"><img src="docs/public/assets/screenshots/landscape3.jpg" alt="我的"></td>
   </tr>
   <tr>
     <td align="center"><sub>一起看 · 开房与房间列表</sub></td>
-    <td align="center"><sub>片源 · 粘贴链接与片库</sub></td>
+    <td align="center"><sub>片源 · 粘贴解析与片库</sub></td>
+    <td align="center"><sub>我的 · 会员中心与情侣空间</sub></td>
   </tr>
 </table>
 
@@ -65,14 +69,14 @@
   <tr>
     <td width="25%"><img src="docs/public/assets/screenshots/portrait1.jpg" alt="新版首页"></td>
     <td width="25%"><img src="docs/public/assets/screenshots/portrait2.jpg" alt="片源"></td>
-    <td width="25%"><img src="docs/public/assets/screenshots/portrait3.jpg" alt="网盘解析"></td>
-    <td width="25%"><img src="docs/public/assets/screenshots/portrait4.jpg" alt="房间播放"></td>
+    <td width="25%"><img src="docs/public/assets/screenshots/portrait3.jpg" alt="我的"></td>
+    <td width="25%"><img src="docs/public/assets/screenshots/portrait4.jpg" alt="观影档案"></td>
   </tr>
   <tr>
     <td align="center"><sub>新版首页</sub></td>
     <td align="center"><sub>片源</sub></td>
-    <td align="center"><sub>网盘解析</sub></td>
-    <td align="center"><sub>房间播放</sub></td>
+    <td align="center"><sub>我的</sub></td>
+    <td align="center"><sub>观影档案</sub></td>
   </tr>
 </table>
 
